@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌟 Everyday Companion
 ### A Full-Stack Web Application for Students & Elders
 
@@ -247,3 +248,7 @@ A: The role is stored in MongoDB and embedded in the JWT payload. On the fronten
 ---
 
 Made with ❤️ as an academic full-stack project.
+=======
+# everyday-companion
+A web platform connecting students and elders to share notes, support, and resources.
+>>>>>>> e11338fe8e1a6bfd9f8253011e8fcca45b3ac530
